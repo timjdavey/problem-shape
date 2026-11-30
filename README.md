@@ -108,6 +108,8 @@ In 2025 [METR](https://arxiv.org/abs/2503.14499) scored its tasks on 16 "messine
 
 We'd like to run the same kind of test with these axes. So far we pulled together a [scratch proof of concept](experiments/metr/README.md). However, note this was built by Claude and it has not been reviewed by a human in depth yet. So please don't put much trust in its results or its design. This is still at the idea stage, and a fuller, properly reviewed study is planned very soon.
 
+By pinning these axes down, we can also create a structured catalog for automated pre-mortems. Right now building a good checks or processes comes from learning or tacit knowledge. More structure helps AI and humans predict unintended consequences, which improves the safety of deploys and our checks.
+
 ## Licence
 
 The writing in this repo is under [CC BY 4.0](LICENCE). You can copy, adapt and build on it for any purpose, including commercial work and training models, as long as you credit [The Shape of a Problem by Tim Davey](https://github.com/timjdavey/problem-shape). You don't need to credit anyone just to tag a task with the end labels. Quotes and the works we link to keep their owners' terms.

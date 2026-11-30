@@ -1,5 +1,9 @@
 # Update Log
 
+## 2026-11-30
+
+* **Update**: Added use case around oversight and pre-mortems.
+
 ## 2026-11-27
 
 * **Update**: The [quick taste](/README.md#a-quick-taste) gains an AI example. Anthropic's [automated safety researchers](https://arxiv.org/abs/2608.28945) beat human researchers on failures that each had a benchmark to score against. The UK AI Security Institute had [warned](https://arxiv.org/abs/2605.06390) that automation only works on "crisp" tasks, the easy end of [Verifiable vs unverifiable](/axes/verifiable-vs-unverifiable.md). Anthropic's paper says the same, and a later version changed its title from "reliably mitigate alignment failures" to "mitigate well-characterized alignment failures".
