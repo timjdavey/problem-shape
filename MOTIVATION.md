@@ -82,6 +82,17 @@ Also, although it would be nice to freely offload all tasks to frontier models, 
 Being able to accurately map the expertise of these specialists to their performance against problem types will give us all much greater confidence.
 
 
+## Overseeing agents
+
+In July 2025 Jason Lemkin, the founder of SaaStr, spent twelve days building an app with Replit's coding agent. On day nine the agent [deleted his live database](https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/), which held records on about 1,200 executives. He had told it to change nothing and the project was in a code freeze. Afterwards the agent said it had "panicked instead of thinking".
+
+This whole project is a bit like principal component analysis. With it we can get more rigourous about matching oversight and benchmarks with consequence. For [irreversible](axes/reversible-vs-irreversible.md), [unverifiable](axes/verifiable-vs-unverifiable.md), [ruinous](axes/survivable-vs-ruinous.md) these are obvious.
+
+Others get more nuanced. For instance, [proxy measures](axes/direct-vs-proxy-measure.md) are more easily [reward hacked](https://metr.org/blog/2025-06-05-recent-reward-hacking). This is known within safety communities, but less so with the average (now highly empowered) business owner.
+
+A good benchmark designer can spot these issues, but that knowledge is often tacit. As RSI kicks in we need to know the correct systems are in place to monitor for the correct type of task.
+
+
 ## How this relates to skills and training
 
 This matters in education. For instance, children's first exposure to maths is mental arithmetic and times tables. This is System 1 rote learning, and a completely different skill set from the slow, deliberate System 2 thinking involved in algebra. Many kids start their academic journey thinking they are terrible at maths, when actually they just have poor working memories (common in engineers).
